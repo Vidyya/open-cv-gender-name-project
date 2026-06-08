@@ -1,0 +1,9 @@
+tensorflow>=2.11
+opencv-python
+numpy
+pillow
+scikit-learn
+deepface
+imutils
+tqdm
+requests
